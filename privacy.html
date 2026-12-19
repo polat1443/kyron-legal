@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KYRON — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f1110;
+      --card: #181c1a;
+      --border: #2a312d;
+      --text: #f2f5f3;
+      --muted: #9ea8a2;
+      --accent: #7da68c;
+      --accent-soft: rgba(125, 166, 140, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .back { color: var(--accent); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .lang-btns { display: flex; gap: 8px; }
+    .lang-btns button {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btns button.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    .meta { color: var(--muted); font-size: 13px; margin: 0 0 28px; }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    .section h2 { margin: 0 0 8px; font-size: 17px; color: var(--accent); }
+    .section p, .section li { margin: 0 0 8px; font-size: 15px; color: var(--text); }
+    .section ul { padding-left: 20px; margin: 6px 0 0; }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="back" href="index.html">← KYRON Legal</a>
+      <div class="lang-btns">
+        <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <div id="content-tr">
+      <h1>KYRON Gizlilik Politikası</h1>
+      <p class="meta">Yayıncı: Arzen Studio · Paket: com.arzen.kyron · Son güncelleme: Aralık 2026</p>
+
+      <div class="section">
+        <h2>1. Çevrimdışı Öncelikli Veri Saklama</h2>
+        <p>KYRON; görevlerinizi, haftalık ders/rutin programlarınızı, kategorilerinizi, meşgul zaman bloklarınızı, bağımsız hatırlatmalarınızı ve odaklanma oturumu kayıtlarınızı öncelikle kendi cihazınızdaki yerel SQLite veritabanında saklar. Hesap oluşturmadan misafir olarak kullandığınız tüm veriler yalnızca cihazınızda kalır ve hiçbir sunucuya gönderilmez.</p>
+      </div>
+
+      <div class="section">
+        <h2>2. Opsiyonel Hesap ve Bulut Senkronizasyonu</h2>
+        <p>İsteğe bağlı olarak e-posta adresinizle bir KYRON hesabı oluşturup <strong>Bulut Senkronizasyonu</strong> özelliğini kullandığınızda, yalnızca hesabınızla eşitlediğiniz planlama verileri şifreli bağlantı (HTTPS/TLS) üzerinden Supabase bulut veritabanında saklanır. Satır düzeyinde güvenlik (Row Level Security) sayesinde buluttaki verilerinize yalnızca kendi hesabınız erişebilir.</p>
+      </div>
+
+      <div class="section">
+        <h2>3. Cihaz İzinleri</h2>
+        <ul>
+          <li><strong>Bildirimler (POST_NOTIFICATIONS):</strong> Zamanladığınız hatırlatmaları, program başlangıç uyarılarını ve odak seansı bitiş bildirimlerini göstermek için kullanılır.</li>
+          <li><strong>Tam Zamanlı Alarm (SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM):</strong> Hatırlatmaların ve ders/program bildirimlerinin tam saatinde çalması için kullanılır.</li>
+          <li><strong>Cihaz Başlangıcı (RECEIVE_BOOT_COMPLETED):</strong> Telefonunuz yeniden başladığında planlı hatırlatmalarınızı geri yüklemek için kullanılır.</li>
+          <li><strong>İnternet (INTERNET):</strong> Yalnızca sizin başlattığınız hesap girişi ve bulut senkronizasyonu işlemleri için kullanılır.</li>
+        </ul>
+        <p>KYRON; kamera, rehber, mikrofon, SMS veya arka plan konum verilerinize erişmez.</p>
+      </div>
+
+      <div class="section">
+        <h2>4. Üçüncü Taraf Paylaşımı ve Reklam</h2>
+        <p>Kişisel verileriniz üçüncü taraflara satılmaz, kiralanmaz veya reklam amaçlı takip edilmez. Uygulama içinde üçüncü taraf reklam ağı veya izleyici (tracker) bulunmaz.</p>
+      </div>
+
+      <div class="section">
+        <h2>5. Veri Dışa Aktarma ve Silme Haklarınız (KVKK / GDPR)</h2>
+        <p><strong>Ayarlar → Veri Yedekleme</strong> ekranından tüm verilerinizi tek dokunuşla <code>.json</code> dosyası olarak cihazınıza kaydedebilir veya paylaşabilirsiniz.</p>
+        <p>Hesabınızı ve bulut verilerinizi kalıcı olarak silmek için uygulama içinden <strong>Ayarlar → Hesap ve Profil → Hesabımı Kalıcı Olarak Sil</strong> adımını kullanabilir veya <a href="delete-account.html">Hesap Silme Sayfası</a> üzerinden talep oluşturabilirsiniz.</p>
+      </div>
+
+      <div class="section">
+        <h2>6. İletişim</h2>
+        <p>Gizlilik ve veri talepleriniz için: <a href="mailto:arzenstudio.support@gmail.com">arzenstudio.support@gmail.com</a></p>
+      </div>
+    </div>
+
+    <div id="content-en" class="hidden">
+      <h1>KYRON Privacy Policy</h1>
+      <p class="meta">Publisher: Arzen Studio · Package: com.arzen.kyron · Last updated: December 2026</p>
+
+      <div class="section">
+        <h2>1. Offline-First Local Storage</h2>
+        <p>KYRON stores your tasks, weekly schedules, categories, busy blocks, standalone reminders, and focus session records locally on your device in an app-private SQLite database. When used in guest mode without signing in, your data never leaves your device.</p>
+      </div>
+
+      <div class="section">
+        <h2>2. Optional Account &amp; Cloud Synchronization</h2>
+        <p>If you optionally create a KYRON account with your email address and trigger <strong>Cloud Sync</strong>, your planning data is transmitted over encrypted HTTPS/TLS connections and stored in Supabase PostgreSQL solely to keep your devices synchronized. Strict Row Level Security (RLS) ensures only your authenticated account can access your records.</p>
+      </div>
+
+      <div class="section">
+        <h2>3. Device Permissions</h2>
+        <ul>
+          <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Used to deliver scheduled reminders, class/schedule alerts, and focus timer completion alerts.</li>
+          <li><strong>Exact Alarms (SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM):</strong> Used to deliver time-critical reminders accurately on schedule.</li>
+          <li><strong>Boot Persistence (RECEIVE_BOOT_COMPLETED):</strong> Used to restore scheduled reminders after your device restarts.</li>
+          <li><strong>Internet (INTERNET):</strong> Used strictly for user-initiated authentication and cloud synchronization.</li>
+        </ul>
+        <p>KYRON does not access your camera, contacts, microphone, SMS, or background location.</p>
+      </div>
+
+      <div class="section">
+        <h2>4. No Ads &amp; No Data Selling</h2>
+        <p>We never sell, rent, or share your personal data with advertisers or data brokers. KYRON contains no third-party ad SDKs or behavioral tracking libraries.</p>
+      </div>
+
+      <div class="section">
+        <h2>5. Data Export &amp; Account Deletion (GDPR / KVKK)</h2>
+        <p>You can export all your data anytime as a portable <code>.json</code> file via <strong>Settings → Data Backup</strong>.</p>
+        <p>To permanently delete your KYRON account and all synced cloud data, use <strong>Settings → Account &amp; Profile → Delete Account Permanently</strong> inside the app, or follow the instructions on our <a href="delete-account.html">Account &amp; Data Deletion page</a>.</p>
+      </div>
+
+      <div class="section">
+        <h2>6. Contact</h2>
+        <p>For privacy inquiries or data requests: <a href="mailto:arzenstudio.support@gmail.com">arzenstudio.support@gmail.com</a></p>
+      </div>
+    </div>
+
+    <footer>© 2026 Arzen Studio · KYRON (`com.arzen.kyron`)</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>

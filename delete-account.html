@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KYRON — Hesap ve Veri Silme / Account &amp; Data Deletion</title>
+  <style>
+    :root {
+      --bg: #0f1110;
+      --card: #181c1a;
+      --border: #2a312d;
+      --text: #f2f5f3;
+      --muted: #9ea8a2;
+      --accent: #7da68c;
+      --danger: #e57373;
+      --accent-soft: rgba(125, 166, 140, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .back { color: var(--accent); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .lang-btns { display: flex; gap: 8px; }
+    .lang-btns button {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btns button.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    .meta { color: var(--muted); font-size: 13px; margin: 0 0 28px; }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    .section h2 { margin: 0 0 8px; font-size: 17px; color: var(--accent); }
+    .section p, .section li { margin: 0 0 8px; font-size: 15px; }
+    .section ol, .section ul { padding-left: 20px; margin: 6px 0 0; }
+    .cta {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 20px;
+      background: var(--danger);
+      color: #fff;
+      font-weight: 600;
+      border-radius: 12px;
+      text-decoration: none;
+    }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="back" href="index.html">← KYRON Legal</a>
+      <div class="lang-btns">
+        <button id="btn-tr" class="active" onclick="setLang('tr')">Türkçe</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <div id="content-tr">
+      <h1>KYRON Hesap ve Veri Silme</h1>
+      <p class="meta">Yayıncı: Arzen Studio · Uygulama: KYRON (`com.arzen.kyron`)</p>
+
+      <div class="section">
+        <h2>1. Uygulama İçinden Anında Hesap Silme (Önerilen)</h2>
+        <p>KYRON bulut hesabınızı ve buluttaki tüm verilerinizi tek seferde, anında ve kalıcı olarak silebilirsiniz:</p>
+        <ol>
+          <li>KYRON uygulamasını açın ve sol menüden <strong>Ayarlar</strong> ekranına girin.</li>
+          <li><strong>Hesap ve Profil</strong> bölümünü açın.</li>
+          <li>En alttaki <strong>Hesabımı Kalıcı Olarak Sil</strong> butonuna dokunun ve onaylayın.</li>
+        </ol>
+      </div>
+
+      <div class="section">
+        <h2>2. Uygulamayı Kaldırdıysanız E-posta ile Silme Talebi</h2>
+        <p>KYRON uygulamasını cihazınızdan kaldırdıysanız, kayıtlı e-posta adresinizden aşağıdaki bağlantı ile hesap silme talebi gönderebilirsiniz. Talebiniz en geç <strong>7 gün</strong> içinde kalıcı olarak işlenir ve tarafınıza onay e-postası gönderilir.</p>
+        <a class="cta" href="mailto:arzenstudio.support@gmail.com?subject=KYRON%20Hesap%20Silme%20Talebi&body=Merhaba%2C%0A%0AKYRON%20uygulamas%C4%B1ndaki%20hesab%C4%B1m%C4%B1n%20ve%20t%C3%BCm%20bulut%20verilerimin%20kal%C4%B1c%C4%B1%20olarak%20silinmesini%20talep%20ediyorum.%0A%0AKay%C4%B1tl%C4%B1%20e-posta%20adresim%3A%20">Hesap Silme Talebi Gönder</a>
+      </div>
+
+      <div class="section">
+        <h2>3. Hangi Veriler Silinir?</h2>
+        <ul>
+          <li><strong>Kalıcı olarak silinenler:</strong> Kimlik doğrulama kaydınız (e-posta ve kullanıcı kimliği), profil ayarlarınız, görevleriniz, kategorileriniz, haftalık programlarınız, günlük planlarınız, zaman bloklarınız, odaklanma aktiviteleriniz, uyku kayıtlarınız ve hatırlatmalarınız.</li>
+          <li><strong>Saklama süresi:</strong> Hesap silme işlemi tamamlandığında hiçbir kişisel veri veya kopya saklanmaz (0 gün).</li>
+          <li><strong>Yalnızca yerel verileri silmek isterseniz:</strong> Uygulama içinden <strong>Ayarlar → Hakkında ve Yasal → Tüm Yerel Verileri Sil</strong> seçeneğini kullanabilirsiniz.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="content-en" class="hidden">
+      <h1>KYRON Account &amp; Data Deletion</h1>
+      <p class="meta">Publisher: Arzen Studio · App: KYRON (`com.arzen.kyron`)</p>
+
+      <div class="section">
+        <h2>1. Instant In-App Account Deletion (Recommended)</h2>
+        <p>You can permanently and immediately delete your KYRON account and all synced cloud data directly inside the app:</p>
+        <ol>
+          <li>Open <strong>KYRON</strong> and navigate to <strong>Settings</strong>.</li>
+          <li>Tap <strong>Account &amp; Profile</strong>.</li>
+          <li>Tap <strong>Delete Account Permanently</strong> at the bottom and confirm.</li>
+        </ol>
+      </div>
+
+      <div class="section">
+        <h2>2. Request Deletion via Email (If App Is Uninstalled)</h2>
+        <p>If you no longer have KYRON installed, send a deletion request from your registered email address using the button below. Your account and all cloud data will be permanently deleted within <strong>7 days</strong> and confirmed via email.</p>
+        <a class="cta" href="mailto:arzenstudio.support@gmail.com?subject=KYRON%20Account%20Deletion%20Request&body=Hello%2C%0A%0APlease%20permanently%20delete%20my%20KYRON%20account%20and%20all%20associated%20cloud%20data.%0A%0ARegistered%20email%3A%20">Send Account Deletion Request</a>
+      </div>
+
+      <div class="section">
+        <h2>3. Data Deleted &amp; Retention</h2>
+        <ul>
+          <li><strong>Data permanently deleted:</strong> Authentication credentials/email, user profile, tasks, categories, weekly schedules, schedule items, daily plans, time blocks, focus activities, sleep records, and reminders.</li>
+          <li><strong>Retention period:</strong> 0 days — no personal data is retained after deletion completes.</li>
+          <li><strong>Local-only data erasure:</strong> In-app via <strong>Settings → About &amp; Legal → Delete All Local Data</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>© 2026 Arzen Studio · Support: <a href="mailto:arzenstudio.support@gmail.com">arzenstudio.support@gmail.com</a></footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
